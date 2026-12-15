@@ -1,3 +1,9 @@
+
+-- Task 1: Database Schema
+	-- Design tables for all entities above
+	-- Include primary keys, foreign keys, and relationships (one-to-many, many-to-many)
+	-- Add constraints and indexes where necessary
+
 CREATE SCHEMA IF NOT EXISTS "public";
 
 -- 1. USERS (Customers & Delivery Agents)
@@ -172,6 +178,20 @@ ALTER TABLE "public"."order_status_logs"
     FOREIGN KEY ("order_id") REFERENCES "public"."orders" ("order_id") ON DELETE CASCADE;
 
 
+
+
+
+
+
+-- Task 2: Seed Data
+	-- 10 Users (customers + delivery agents)
+	-- 5 Restaurants
+	-- 20 Menu Items
+	-- 30 Orders
+	-- 60 Order Items
+	-- 15 Delivery Assignments
+	-- 20 Reviews
+	-- Audit logs for order status changes
 
 BEGIN;
 
